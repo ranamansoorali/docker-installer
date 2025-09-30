@@ -24,7 +24,7 @@ The script configures Docker’s official repository, installs required packages
 1. Clone this repository:
    ```bash
    git clone https://github.com/ranamansoorali/docker-installer.git
-   cd docker_installer
+   cd docker-installer
    ```
 
 2. Make the script executable:
